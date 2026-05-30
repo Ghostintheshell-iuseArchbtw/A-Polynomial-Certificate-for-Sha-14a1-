@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or paper, please cite it as below."
+type: software
+title: "A Polynomial Certificate for |Sha(14a1)| = 1 via Mock Theta Cyclotomic Arithmetic"
+authors:
+  - family-names: "Burke"
+    given-names: "Joseph Daniel"
+    name-suffix: "III"
+    affiliation: "Independent Researcher"
+date-released: 2026-05-30
+version: "1.0"
+license: CC-BY-4.0
+keywords:
+  - mock theta functions
+  - Birch-Swinnerton-Dyer conjecture
+  - Tate-Shafarevich group
+  - elliptic curves
+  - cyclotomic fields
+  - Lean 4
+  - formal verification
+  - Ramanujan
+abstract: >
+  A machine-checked derivation that the Tate-Shafarevich group of the elliptic
+  curve 14a1 (Cremona label) has order |Sha(14a1)| = 1, conditional on two
+  standard hypotheses: Cassels' theorem (|Sha| is a perfect square if finite)
+  and the BSD-Universal Formula scaling law at k=7 (Burke 2026, Theorem 13.4).
+  Given these, the determination reduces to a purely algebraic argument: the
+  deviation polynomial P_7(v) = 337v^3 - 504v^2 - 343v + 49, computed from
+  Ramanujan's third-order mock theta function at primitive 7th roots of unity,
+  admits no root of the form m^2 * Delta_1 with m >= 2 and Delta_1 in (1,2), by
+  Cauchy's root bound and the Intermediate Value Theorem. The implication is
+  formalized in Lean 4 with zero admitted proof obligations; all polynomial
+  arithmetic is proven constructively. This is a formal derivation conditional
+  on the stated axioms, not a standalone proof of BSD.
